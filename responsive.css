@@ -1,0 +1,276 @@
+/* ===== RESPONSIVE: va DESPUÉS de estilo.css ===== */
+
+:root {
+    --barra: clamp(30px, 4vw, 70px);     /* alto de las barras azules */
+    --escalon: clamp(40px, 8vw, 150px);  /* alto de los escalones */
+}
+
+.boton-menu { display: none; }
+
+/* ---------- SOLO CELULAR Y TABLET: el computador no se toca ---------- */
+@media (max-width: 1100px) {
+
+    body { overflow-x: hidden; }
+
+    /* BARRAS Y ESCALONES */
+    .bloquesito-azulejo, .divsito2, .divsito {
+        width: 100%;
+        height: var(--barra);
+        margin-left: 0;
+    }
+    .divsito3, .divsito4 { width: clamp(40px, 10vw, 200px); height: var(--escalon); }
+    .divsito5, .divsito6 { width: clamp(24px, 6vw, 120px); height: var(--escalon); }
+    .divsito4, .divsito6 { margin-top: calc(var(--escalon) * -1); margin-left: auto; }
+    .divsito5 { margin-top: 0; }
+    .tg-visual .divsito3, .tg-visual .divsito4 { top: var(--barra); }
+    .tg-visual .divsito5, .tg-visual .divsito6 { top: calc(var(--barra) + var(--escalon)); }
+    .tg-imagen { padding-top: var(--barra); }
+    .cenit-imagen, .comida-imagen { margin-top: calc(var(--escalon) * -2); }
+    .see-myself { margin-top: calc(var(--escalon) * -1.3); }
+
+    /* PORTADAS DE CADA PÁGINA */
+    :is(.portada-fotografia, .portada-Ilustración, .portada-branding) {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        height: auto;
+        min-height: clamp(420px, 55vw, 900px);
+        padding: 40px 8%;
+    }
+    :is(.portada-fotografia, .portada-Ilustración, .portada-branding) .fondo-foto {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+    }
+    :is(.titulo-foto, .titulo-fotoA, .linea-foto, .linea-fotoA,
+        .flecha-foto, .flecha-fotoA, .descripcion-foto, .descripcion-fotoA) {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin: 0 0 16px;
+        z-index: 1;
+    }
+    .titulo-foto, .titulo-fotoA { font-size: clamp(40px, 8vw, 150px); }
+    .linea-foto, .linea-fotoA { width: min(500px, 70%); height: 12px; }
+    .descripcion-foto, .descripcion-fotoA {
+        width: min(500px, 100%);
+        font-size: clamp(15px, 1.5vw, 21px);
+        line-height: 1.4;
+    }
+
+    /* PORTADA DE INICIO */
+    .portada { height: clamp(520px, 65vw, 1000px); }
+    .portada-contenido { align-items: center; text-align: center; }
+    .logo-portada { width: min(600px, 85%); transform: none; }
+    .valor { margin: clamp(-80px, -5vw, 0px) 20px 0; transform: none; }
+    .boton-portada { margin-left: 0; transform: none; }
+
+    /* PERFIL: dos columnas */
+    body:has(.fotomia) {
+        display: grid;
+        grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+        align-content: start;
+    }
+    body:has(.fotomia) > * { grid-column: 1 / -1; min-width: 0; }
+    .bloque-azul { width: min(800px, 50%); margin-left: 0; }
+    body:has(.fotomia) > .fotomia {
+        grid-column: 1;
+        grid-row: span 3;
+        width: 85%;
+        margin: 30px auto 0;
+        align-self: start;
+    }
+    body:has(.fotomia) > :is(.subtitulo, .bloquesito, .perfil-habilidades) {
+        grid-column: 2;
+        margin: 20px 5% 0 0;
+    }
+    body:has(.fotomia) > .bloquesito { width: 40px; }
+    body:has(.fotomia) > .perfil-habilidades { width: auto; }
+    .textoyop { font-size: clamp(26px, 3.2vw, 48px); }
+    .descripcion-perfil p { width: 100%; }
+    .linea-azul { width: 100%; }
+    .herramienta { width: clamp(55px, 6vw, 110px); }
+    .herramienta img { width: 100%; height: auto; aspect-ratio: 1; }
+    .cinta-textoB { margin-top: 60px; }
+
+    /* PROYECTOS */
+    .Proc {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-content: center;
+        align-items: center;
+        padding: 40px 5%;
+    }
+    .Proc img { grid-column: 1; grid-row: span 3; width: 90%; height: auto; margin: 0 auto; }
+    .Proc h1 { grid-column: 2; margin: 0; text-align: center; font-size: clamp(36px, 5vw, 78px); }
+    .Proc .linea-proyectos { grid-column: 2; margin: 15px auto; }
+    .Proc p { grid-column: 2; width: 100%; margin: 0; }
+
+    .areas-grid { display: flex; flex-wrap: wrap; justify-content: center; padding: 0 20px; }
+    .areas-grid .area-button:nth-child(n) { transform: none; width: min(280px, 100%); height: 160px; }
+    .area-button span { font-size: 24px; }
+    .divsito { margin-top: 50px; }
+
+    /* PIE DE PÁGINA */
+    .footer { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; align-items: center; }
+    .footer-left { grid-column: 1; grid-row: 1; width: 100%; margin: 0; }
+    .redes-iconos { grid-column: 1; grid-row: 2; margin: 0; flex-wrap: wrap; }
+    .footer-right { grid-column: 2; grid-row: 1 / 3; width: 100%; }
+    .redes-iconos img { width: clamp(55px, 6vw, 100px); height: clamp(55px, 6vw, 100px); }
+
+    /* FOTOGRAFÍA */
+    .xiss { position: relative; width: 100%; height: auto; background: transparent; }
+    .xiss::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: clamp(40px, 9vw, 160px);
+        height: 100px;
+        background: #3E92CC;
+    }
+    .mini { position: relative; width: auto; margin: 0 6%; padding-top: 110px; font-size: clamp(28px, 4vw, 60px); }
+    .descrip { width: auto; margin: 30px 8% 0; font-size: clamp(15px, 1.6vw, 24px); }
+    .descrip br { display: none; }
+    .divsito7 { width: clamp(100px, 24vw, 400px); margin-top: 50px; }
+    .galeria-proyectos .proyecto { transform: none !important; }
+    .marco-imagen { width: 100%; padding: clamp(12px, 2.5vw, 30px); }
+}
+
+/* ---------- TABLET Y CELULAR ---------- */
+@media (max-width: 900px) {
+
+    /* MENÚ HAMBURGUESA */
+    .encabezado { position: relative; z-index: 100; }
+    .logo { transform: none; }
+    .logo img { height: 60px; }
+    .boton-menu {
+        display: block;
+        background: none;
+        border: none;
+        color: #ffffff;
+        font-size: 34px;
+        cursor: pointer;
+    }
+    .menu-derecha {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 18px;
+        margin: 0;
+        padding: 24px;
+        background: #3E92CC;
+    }
+    .menu-derecha.abierto { display: flex; }
+    .menu-enlaces { flex-direction: column; gap: 18px; }
+    .menu-enlaces a { font-size: 17px; }
+
+    /* TODO EN UNA COLUMNA */
+    body:has(.fotomia) { display: block; }
+    .fotomia { width: 85%; margin: 30px auto 0; }
+    .subtitulo, .bloquesito, .perfil-habilidades { margin: 20px 6% 0; }
+    .perfil-habilidades { width: auto; }
+    .lista-herramientas { justify-content: center; }
+    .Proc { display: block; text-align: center; }
+    .Proc img { display: block; width: 70%; }
+    .Proc h1 { margin-top: 20px; }
+    .Proc p br, .descripcion-foto br, .descripcion-fotoA br { display: none; }
+
+    /* TÍTULOS Y TEXTOS */
+    :is(.see-titulo, .postre-titulo, .sz-titulo, .cenit-titulo)::before {
+        width: 40px;
+        height: 30px;
+        flex-shrink: 0;
+    }
+    :is(.see-titulo, .postre-titulo, .sz-titulo, .cenit-titulo) h2 {
+        margin-left: 16px;
+        font-size: 22px;
+    }
+    :is(.see-texto, .postre-texto, .sz-texto, .cenit-texto) {
+        width: auto;
+        margin: 20px 7% 0;
+        font-size: 15px;
+    }
+    :is(.see-bloque, .postre-bloque, .sz-bloque, .bocetos-bloque, .paginas-bloque) {
+        width: 80px;
+        height: 26px;
+        margin-top: 30px;
+    }
+
+    /* CUADROS E IMÁGENES */
+    :is(.see-marco, .postre-marco, .practice-marco) {
+        width: 84%;
+        margin: 30px auto 0;
+        padding: 14px;
+    }
+    .afiches { flex-direction: column; align-items: center; gap: 35px; }
+    .afiche { width: 84%; padding: 14px; }
+    .bocetos-grupo { grid-template-columns: 1fr; row-gap: 30px; width: 84%; margin: 30px auto 0; }
+    .boceto-2 { margin-top: 0; }
+    .boceto-3 { grid-column: 1; width: auto; margin-left: 0; }
+    .boceto figcaption { font-size: 15px; }
+    .paginas-fila { flex-direction: column; margin-left: 0; }
+    .paginas :is(.pagina-1, .pagina-2, .pagina-3) {
+        width: 90%;
+        margin: 20px auto 0;
+        left: 0;
+    }
+}
+
+@media (max-width: 1100px) {
+/* ===== PORTADA DE INICIO: grupo a la izquierda ===== */
+.portada .portada-contenido {
+    width: clamp(280px, 42vw, 650px);
+    max-width: 90%;
+    margin: 0 auto 0 5%;
+    align-items: center;
+    text-align: center;
+}
+.portada .logo-portada { width: 100%; max-width: 100%; transform: none; }
+.portada .valor {
+    margin: clamp(-60px, -4vw, -10px) 0 0;
+    transform: none;
+    font-size: clamp(16px, 1.6vw, 22px);
+}
+.portada .boton-portada { margin: 15px 0 0; transform: none; }
+}
+
+/* ===== TABLET Y CELULAR: perfil centrado ===== */
+@media (max-width: 900px) {
+    body:has(.fotomia) > .fotomia {
+        display: block;
+        width: min(85%, 450px);
+        margin: 30px auto 0;
+    }
+    body:has(.fotomia) > :is(.subtitulo, .perfil-habilidades) {
+        width: auto;
+        margin: 24px 7% 0;
+        text-align: center;
+    }
+    body:has(.fotomia) > .bloquesito { margin: 20px auto 0; }
+    .textoyop { font-size: clamp(26px, 7vw, 42px); line-height: 1.2; }
+    .descripcion-perfil p { width: 100%; text-align: center; font-size: 15px; }
+    .linea-azul { width: 80%; margin: 24px auto; }
+    .seccion-herramientas h2 { text-align: center; font-size: 28px; }
+    .lista-herramientas { justify-content: center; margin: 10px 0 0; gap: 22px; }
+    .herramienta { width: 64px; }
+    .bloque-azul { width: 60%; }
+
+    /* PIE DE PÁGINA en una columna */
+    .footer { display: flex; flex-direction: column; text-align: center; }
+    .footer-left p { margin: 0 auto; }
+    .redes-iconos { justify-content: center; }
+}
+
+/* ===== CELULAR PEQUEÑO: portada centrada ===== */
+@media (max-width: 500px) {
+    .portada .portada-contenido { margin: 0 auto; }
+}

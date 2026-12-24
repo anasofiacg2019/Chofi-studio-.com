@@ -1,0 +1,1968 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #142C45;
+}
+
+.encabezado{
+    width: 100%;
+    height: 65px;
+    background-color:#3E92CC; 
+}
+
+.menu{
+    width: 90%;
+    height: 100%;
+    margin: 0 auto;
+    max-width: 1500px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    transform: translateX(-40px);
+}
+
+.logo img {
+    width:auto;
+    height: 100px;
+    display: block;
+}
+
+
+
+.menu-derecha {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-right: 30px;
+}
+
+.menu-enlaces {
+display: flex;
+align-items: center;
+gap: 25px;
+justify-content: flex-end;
+list-style: none;
+margin: 0;
+padding: 0;
+white-space: nowrap;
+
+}
+
+.menu-enlaces li {
+    white-space: nowrap;
+}
+
+.menu-enlaces a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+.menu-enlaces a:hover {
+    color: #142C45;
+}
+
+.contenedor-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.boton-lupa {
+background: none;
+border: none;
+color: white;
+font-size: 25px;
+cursor: pointer;
+}
+
+#campoBuscar {
+    width: 0;
+    opacity: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+#campoBuscar.activo {
+    width: 190px;
+    opacity: 1;
+    padding: 8px 12px;
+}
+
+.buscador {
+    color: white;
+    font-size: 23px;
+    text-decoration: none;
+}
+
+
+
+
+.portada {
+    width: 100%;
+    height: 1000px;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+}
+
+
+
+.portada-fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+
+
+.portada-color {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 112, 45, 0.30);
+    z-index: 1;
+}
+
+
+
+.portada-contenido {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+
+.logo-portada {
+    width: 700px;
+    max-width: 600%;
+    height: auto;
+    object-fit: contain;
+    transform: translateX(70px);
+
+}
+
+
+
+.valor {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: -80px;
+    margin-left: 20px;
+    transform: translateX(220px);
+}
+
+
+
+.boton-portada {
+    display: inline-block;
+    background-color: white;
+    color: #142C45;
+
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+
+    padding: 10px 35px;
+    border-radius: 25px;
+
+    margin-top: 15px;
+    margin-left: 20px;
+
+    transition: 0.3s;
+    transform: translateX(300px);
+}
+
+.boton-portada:hover {
+    background-color: #142C45;
+    color: white;
+}
+
+
+
+.cinta-texto {
+    width: 100%;
+    height: 35px;
+    background-color: #3E92CC;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.grupo-texto{
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+    animation: desplazamiento 20s linear infinite;
+}
+
+.grupo-texto span{
+    flex-shrink:0; 
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    padding-right: 30px;
+}
+
+@keyframes desplazamiento {
+    0% {
+        transform: translateX(100);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.bloque-azul {
+    background-color: #3E92CC;
+    width: 800px;
+    height: 70px;
+
+    margin-top: 30px;
+    margin-left: -50px;
+    
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+.bloque-azul p {
+    color: white;
+    font-size: 35px;
+    margin: 0;
+    font-weight: bold;
+font-family: "p22-underground-sc", sans-serif;
+font-weight: 600;
+font-style: normal;
+
+
+}
+
+
+.fotomia {
+   width: 600px;
+    height: auto;
+    background: transparent;
+    display: block;
+    object-fit: contain;
+    position: relative;
+    margin-left: 160px;
+    margin-top: 30px;
+    
+}
+
+
+.textoyop {
+  color: #ffffff;
+  font-size: 48px;
+  font-family: "p22-underground-sc", sans-serif;
+font-weight: 600;
+font-style: normal;
+}
+
+.subtitulo {
+  margin-left: 850px;  
+  margin-top: -600px;   
+}
+
+.bloquesito {
+    background-color: #3E92CC;
+    width: 40px;
+    height: 40px;
+
+    margin-top: 30px;
+    margin-left: 850px;
+    
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+
+/* CONTENEDOR GENERAL */
+.perfil-habilidades {
+    width: 100%;
+    position: relative;
+    padding: 0;
+    box-sizing: border-box;
+    margin-left: 900px;
+    margin-top:-30px;
+}
+
+/* TEXTO DESCRIPTIVO */
+.descripcion-perfil {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    position: relative;
+}
+
+.descripcion-perfil p {
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.65;
+    margin: 0;
+    width: 100%;
+    width: 900px;
+}
+
+
+
+/* LÍNEA AZUL HORIZONTAL */
+.linea-azul {
+    width: 100%;
+    height: 14px;
+    background-color: #3E92CC;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    width: 700px;
+}
+
+/* SECCIÓN HERRAMIENTAS */
+.seccion-herramientas {
+    width: 100%;
+}
+
+.seccion-herramientas h2 {
+    color: white;
+    font-size: 35px;
+    letter-spacing: 2px;
+    margin: 0 0 5px 0;
+    font-family: "p22-underground-sc", sans-serif;
+font-weight: 600;
+font-style: normal;
+}
+
+/* CONTENEDOR DE ICONOS */
+.lista-herramientas {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-left: 5px;      /* súbelo para moverlos más a la derecha */
+    margin-top: 20px;
+}
+
+/* CADA HERRAMIENTA */
+.herramienta {
+    width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* IMÁGENES */
+.herramienta img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+/* BARRITA DEBAJO DE CADA ICONO */
+.barra-herramienta {
+    width: 100%;
+    height: 7px;
+    background-color: #3E92CC;
+    margin-top: 10px;
+    width: 50px;
+    position: relative;
+
+}
+
+.nivel-herramienta {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 75%;
+    height: 7px;
+    background-color: #ffffff;
+    z-index: 2;
+}
+
+.cinta-textoB {
+    width: 100%;
+    height: 35px;
+    background-color: #3E92CC;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    margin-top: 300px;
+    position:relative;
+}
+
+.grupo-textoB {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+    animation: desplazamiento 20s linear infinite;
+}
+
+.grupo-textoB span{
+    flex-shrink:0; 
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    padding-right: 30px;
+}
+
+@keyframes desplazamiento {
+    0% {
+        transform: translateX(100);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.Proc {
+     width: 100%;
+}
+
+.Proc h1{
+    color: white;
+
+    font-size: 78px;
+    letter-spacing: 2px;
+    margin-top: -400px;
+    margin-left: 1100px;
+    font-family: "p22-underground-sc", sans-serif;
+font-weight: 600;
+font-style: normal;
+}
+
+.Proc img {
+ width: 35%;
+    height: 35%;
+    object-fit: contain;
+    object-position: center;
+    margin-top: 120px;
+    margin-left: 190px;
+}
+
+.linea-proyectos {
+    width: 260px;
+    height: 18px;
+    background-color: #3E92CC;
+    position: relative;
+    margin-top: 15px;
+    margin-bottom: 35px;
+    margin-left: 1170px;
+}
+
+/* PÁRRAFO */
+.Proc p {
+    color: white;
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    position:relative;
+    width: 90%;
+    margin-top: -15px;
+    margin-left: 849px;
+    width: 900px;
+    text-align:center;
+    font-family:'Montserrat', sans-serif;
+}
+
+
+
+/* CONTENEDOR GENERAL */
+
+.areas-container {
+    width: 100%;
+    padding: 30px 0;
+}
+
+/* DISTRIBUCIÓN DE LOS BOTONES */
+
+.areas-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px 35px;
+    justify-items: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* POSICIÓN DE LOS DOS ÚLTIMOS BOTONES */
+
+.area-button:nth-child(1) {
+    transform: translate(-190px, 200px);
+}
+
+.area-button:nth-child(2) {
+    transform: translate(-30px, 200px);
+}
+
+.area-button:nth-child(3) {
+    transform: translate(100px, 200px);
+}
+
+.area-button:nth-child(4) {
+    grid-column: 2 / span 2;
+     transform: translate(-450px, 300px);
+}
+
+
+.area-button:nth-child(5) {
+    grid-column: 4 / span 2;
+     transform: translate(-400px, 300px);
+}
+
+
+/* BOTÓN COMPLETO */
+
+.area-button {
+    width: 300px;
+    height: 120px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-decoration: none;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    perspective: 500px;
+}
+
+/* BASE INFERIOR CON DEGRADADO */
+
+.area-button::before {
+    content: "";
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+
+    background: linear-gradient(
+        to bottom,
+        #e6e7e9 0%,
+        #b5bac1 35%,
+        #677483 75%,
+        #26394d 100%
+    );
+
+    border-radius: 0 0 27px 27px;
+
+    box-shadow:
+        inset 0 5px 8px rgba(255,255,255,0.25),
+        0 5px 8px rgba(0,0,0,0.15);
+
+    transition: all 0.15s ease;
+}
+
+/* SUPERFICIE BLANCA DE LA TECLA */
+
+.area-button span {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 81px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #ffffff;
+    border: 3px solid #080808;
+    border-radius: 33px;
+
+    color: #080808;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    box-shadow: 0 4px 0 rgba(0,0,0,0.25);
+
+    transition: all 0.15s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.area-button:hover span {
+    background: #e5eff8;
+    transform: translateY(-3px);
+}
+
+.area-button:hover::before {
+    filter: brightness(1.12);
+}
+
+/* EFECTO AL PRESIONAR */
+
+.area-button:active span,
+.area-button.is-pressed span {
+    transform: translateY(12px) scale(0.96);
+    background: #a9c9e5;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.2);
+}
+
+.area-button:active::before,
+.area-button.is-pressed::before {
+    filter: brightness(0.75);
+    height: 78px;
+}
+
+/* QUITAR ESTILOS DE ENLACE */
+
+.area-button:focus-visible {
+    outline: 3px solid #8fc9ff;
+    outline-offset: 5px;
+}
+
+
+.divsito{
+    width: 2010px;
+    height: 70px;
+    background-color: #3E92CC;
+    position: relative;
+    margin-top: 500px;
+    margin-bottom: 35px;
+    margin-left: -100px;
+}
+
+
+/* FOOTER GENERAL */
+
+.footer {
+    width: 100%;
+    min-height: 230px;
+    background-color: #306991;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 30px 7%;
+    box-sizing: border-box;
+}
+
+
+/* LADO IZQUIERDO */
+
+.footer-left {
+    width: 40%;
+    margin-top:-60px;
+    margin-left:-5px;
+}
+
+.footer-left p {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    line-height: 25px;
+    font-family:'Montserrat', sans-serif;
+
+    max-width: 360px;
+    margin-bottom: 25px;
+}
+
+
+/* IMAGEN DE REDES SOCIALES */
+
+.redes-container {
+    width: 245px;
+    height: 60px;
+    position: relative;
+}
+
+.redes-imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* ENLACES INVISIBLES */
+
+.red-social {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 25%;
+    z-index: 2;
+}
+
+.facebook {
+    left: 0%;
+}
+
+.instagram {
+    left: 25%;
+}
+
+.correo {
+    left: 50%;
+}
+
+.youtube {
+    left: 75%;
+}
+
+
+/* LADO DERECHO */
+
+.footer-right {
+    width: 40%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* LOGOTIPO */
+
+.footer-logo {
+    width: 240px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+
+/* DERECHOS RESERVADOS */
+
+.copyright {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+        font-family:'Montserrat', sans-serif;
+}
+
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .footer {
+        flex-direction: column;
+        gap: 35px;
+        padding: 35px 20px;
+    }
+
+    .footer-left,
+    .footer-right {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-logo {
+        width: 200px;
+    }
+
+}
+
+
+
+/* CONTENEDOR DE REDES */
+.redes-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    position: absolute;
+    left: 100px;
+    top: 120px;
+}
+
+/* BOTÓN GENERAL */
+.boton-red {
+    width: 56px;
+    height: 56px;
+
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    background: linear-gradient(
+        145deg,
+        #00aaff 0%,
+        #0064e8 45%,
+        #001b91 100%
+    );
+
+    border: 2px solid #00166b;
+
+    box-shadow:
+        inset 0 3px 5px rgba(255,255,255,0.8),
+        inset 0 -5px 7px rgba(0,0,70,0.8),
+        0 3px 4px rgba(0,0,0,0.5);
+
+    position: relative;
+
+    transition: all 0.3s ease;
+}
+
+/* BRILLO SUPERIOR */
+.boton-red::before {
+    content: "";
+    position: absolute;
+
+    top: 4px;
+    left: 9px;
+
+    width: 65%;
+    height: 28%;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(255,255,255,0.7),
+        rgba(255,255,255,0)
+    );
+
+    pointer-events: none;
+}
+
+.bloquesito-azulejo{
+width:100%;
+width: 2000px;
+height:70px;
+background-color:#3E92CC;
+}
+
+.portada-fotografia {
+    position: relative;
+    width: 100%;
+    height: 900px;
+    overflow: visible;
+}
+
+/* IMAGEN */
+.fondo-foto {
+     position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+    z-index: 1;
+}
+
+/* TITULO */
+.titulo-foto {
+    position: absolute;
+    top: 105px;
+    left: 95px;
+    z-index: 2;
+
+    margin-top: 200px;
+    margin-left:200px;
+    font-size: 150px;
+    color: #10194D;
+    font-family: "p22-underground-sc", sans-serif;
+font-weight: 600;
+font-style: normal;
+}
+
+/* LINEA */
+.linea-foto {
+    position: absolute;
+    top: 198px;
+    left: 92px;
+    margin-top:365px;
+    margin-left:210px;
+    z-index: 2;
+
+    width: 500px;
+    height: 15px;
+    background: #10194D;
+    border-radius: 20px;
+}
+
+/* FLECHA */
+.flecha-foto {
+    position: absolute;
+    top: 285px;
+    margin-top:260px;
+    margin-left:190px;
+    left: 60px;
+    z-index: 2;
+    width:50px;
+    height:40px;
+
+    font-size: 45px;
+    color: #10194D;
+}
+
+/* TEXTO */
+.descripcion-foto {
+    position: absolute;
+    top: 285px;
+    margin-top:300px;
+    margin-left:200px;
+    left: 120px;
+    z-index: 2;
+
+    width: 500px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 21px;
+    line-height: 1.1;
+    font-weight: 600;
+    color: #10194D;
+}
+
+.divsito2{
+width:100%;
+width: 2000px;
+height:70px;
+background-color:#3E92CC;
+margin-top:0px;
+}
+
+
+.divsito3{
+width:100%;
+width: 200px;
+height:150px;
+background-color:#3E92CC;
+margin-top:0px;
+}
+
+.divsito4{
+width:100%;
+width: 200px;
+height:150px;
+background-color:#3E92CC;
+margin-top:-150px;
+margin-left:1710px;
+}
+
+.divsito5{
+width:100%;
+width: 120px;
+height:150px;
+background-color:#3E92CC;
+margin-top:-10px;
+}
+
+.divsito6{
+width:100%;
+width: 120px;
+height:150px;
+background-color:#3E92CC;
+margin-top:-150px;
+margin-left:1789px; 
+}
+
+.xiss{
+width:100%;
+width: 160px;
+height: 100px;
+background-color:#3E92CC;
+margin-top:-25px;
+}
+
+.mini {
+    margin-top: 100px;
+    margin-left:200px;
+    font-size: 60px;
+    color: #ffffff;
+    width:100%;
+    width: 900px;
+}
+
+.descrip{
+
+    margin-top: 50px;
+    margin-left:280px;
+    font-size: 24px;
+    color: #ffffff;
+    width:100%;
+    width: 1600px;
+    font-family:'Montserrat', sans-serif;
+    line-height:1.7;
+}
+
+.divsito7{
+width:100%;
+width: 400px;
+height: 100px;
+background-color:#3E92CC;
+margin-top:300px;
+}
+
+
+/* GALERÍA DE PROYECTOS */
+
+.galeria-proyectos {
+    width: 85%;
+    max-width: 1100px;
+    margin: 60px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+
+    align-items: start;
+}
+
+
+/* COLUMNAS */
+
+.columna-galeria {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* CADA PROYECTO */
+
+.proyecto {
+    width: 100%;
+    padding: 0 12px 10px;
+}
+
+
+/* MARCOS AZULES */
+
+.marco-imagen {
+    width: 108%;
+    padding: 30px;
+
+    background-color: #3E92CC;
+
+    box-shadow: 8px 8px 0px #FFFFFF;
+
+    margin-bottom: 22px;
+}
+
+
+/* IMAGEN DENTRO DEL MARCO */
+
+.marco-imagen img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+}
+
+
+/* PROPORCIONES DE LAS IMÁGENES */
+
+.marco-imagen.vertical {
+    aspect-ratio: 0.85 / 1;
+}
+
+.marco-imagen.horizontal {
+    aspect-ratio: 1 / 1;
+}
+
+
+/* TEXTOS DEBAJO DE LAS IMÁGENES */
+
+.proyecto h3 {
+    color: #FFFFFF;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+
+.proyecto p {
+    color: #FFFFFF;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-style: italic;
+    font-weight: 400;
+
+    line-height: 1.5;
+}
+
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .galeria-proyectos {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}
+
+
+/* MOVER CUADROS INDIVIDUALMENTE */
+
+/* Primer cuadro */
+.columna-galeria:first-child .proyecto:nth-child(1) {
+    transform: translate(-40px, 0px);
+}
+
+/* Segundo cuadro */
+.columna-galeria:first-child .proyecto:nth-child(2) {
+    transform: translate(-40px, 0px);
+}
+
+/* Tercer cuadro */
+.columna-galeria:last-child .proyecto:nth-child(1) {
+    transform: translate(40px, 0px);
+}
+
+/* Cuarto cuadro */
+.columna-galeria:last-child .proyecto:nth-child(2) {
+    transform: translate(40px, 0px);
+}
+
+/* QUINTO CUADRO: Lute */
+.columna-galeria:first-child .proyecto:nth-child(3) {
+    transform: translate(60px, 0px);
+}
+
+/* SEXTO CUADRO: Elegancia floral */
+.columna-galeria:last-child .proyecto:nth-child(3) {
+    transform: translate(-60px, 0px);
+}
+
+/* SÉPTIMO CUADRO: Aroma a rosas */
+.columna-galeria:last-child .proyecto:nth-child(4) {
+    transform: translate(80px, 40px);
+}
+
+
+.portada-Ilustración {
+    position: relative;
+    width: 100%;
+    height: 900px;
+    overflow: visible;
+}
+
+
+/* IMAGEN DEL PERSONAJE */
+
+.taironas-visual {
+    width: 100%;
+    height: 415px;
+    position: relative;
+    z-index: 0;
+}
+
+.imagen-taironas {
+    display: block;
+    position: relative;
+
+    width: 105%;
+    height: auto;
+
+    margin-left: -2.5%;
+
+    object-fit: contain;
+    z-index: 1;
+}
+
+/* DEGRADADO ENTRE NEGRO Y AZUL */
+
+.taironas-visual {
+    width: 100%;
+    position: relative;
+    background-color: #000000;
+    overflow: visible;
+    padding-top: 45px;
+    padding-bottom: 100px;
+}
+
+.taironas-visual::after {
+     content: "";
+    position: absolute;
+    bottom: -300%;
+    left: 0;
+
+    width: 100%;
+    height: 220px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(20, 44, 69, 0.45) 40%,
+        #142C45 100%
+    );
+
+    
+    z-index: 2;
+    pointer-events: none;
+}
+
+
+
+
+
+
+
+
+.titulo-fotoA {
+    position: absolute;
+    top: 105px;
+    left: 95px;
+    z-index: 2;
+
+    margin-top: 200px;
+    margin-left:200px;
+    font-size: 150px;
+    color: #FFFFFF;
+    font-family: "p22-underground-sc", sans-serif;
+font-weight: 600;
+font-style: normal;
+}
+
+.linea-fotoA {
+    position: absolute;
+    top: 198px;
+    left: 92px;
+    margin-top:365px;
+    margin-left:210px;
+    z-index: 2;
+
+    width: 500px;
+    height: 15px;
+    background: #FFFFFF;
+    border-radius: 20px;
+}
+
+
+.flecha-fotoA {
+    position: absolute;
+    top: 285px;
+    margin-top:260px;
+    margin-left:190px;
+    left: 60px;
+    z-index: 2;
+    width:50px;
+    height:40px;
+
+    font-size: 45px;
+    color: #FFFFFF;
+}
+
+.descripcion-fotoA {
+    position: absolute;
+    top: 285px;
+    margin-top:300px;
+    margin-left:200px;
+    left: 120px;
+    z-index: 2;
+
+    width: 500px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 21px;
+    line-height: 1.1;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+
+
+.taironas-visual .divsito2 {
+    position: absolute;
+    top: 0;
+    left: 30px;
+
+    width: calc(100% - 60px);
+    height: 70px;
+
+    margin: 0;
+    z-index: 3;
+}
+
+.taironas-visual .divsito3 {
+    position: absolute;
+    top: 55px;
+    left: 0;
+
+    width: 200px;
+    height: 150px;
+
+    margin: 0;
+    z-index: 3;
+}
+
+.taironas-visual .divsito4 {
+    position: absolute;
+    top: 55px;
+    right: 0;
+
+    width: 200px;
+    height: 150px;
+
+    margin: 0;
+    z-index: 3;
+}
+
+.taironas-visual .divsito5 {
+    position: absolute;
+    top: 195px;
+    left: 0;
+
+    width: 120px;
+    height: 150px;
+
+    margin: 0;
+    z-index: 3;
+}
+
+.taironas-visual .divsito6 {
+    position: absolute;
+    top: 195px;
+    right: 0;
+
+    width: 120px;
+    height: 150px;
+
+    margin: 0;
+    z-index: 3;
+}
+
+/* SECCIÓN SUZUKI */
+
+.suzuki {
+    width: 100%;
+    min-height: 370px;
+    background-color: #142c45;
+    position: relative;
+    padding-bottom: 30px;
+    overflow: hidden;
+}
+
+/* LOGO */
+
+.imagen-logo {
+    width: 100%;
+
+    height: auto;
+    background-color: white;
+}
+
+.imagen-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+
+.titulo-taironas {
+    margin-left: 3%;
+    margin-top: 20px;
+}
+
+.titulo-taironas h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+
+
+/* ===== SEE MYSELF (pegar al FINAL de estilo.css) ===== */
+ 
+/* Ajuste de tus divs para que lleguen justo a los bordes */
+.bloquesito-azulejo,
+.modelado-visual .divsito2 { width: 100%; }
+.modelado-visual .divsito4,
+.modelado-visual .divsito6 { margin-left: auto; }
+ 
+.see-myself {
+    margin-top: -200px;            /* sube el cuadro entre los escalones */
+    padding-bottom: 80px;
+}
+ 
+/* CUADRO AZUL CON SOMBRA BLANCA */
+.see-marco {
+    width: 63vw;
+    margin-left: max(10vw, 220px);
+    padding: 3vw 2.2vw 4vw;
+    background-color: #3E92CC;
+    box-shadow: 1.8vw 1.7vw 0 #ffffff;
+}
+ 
+.see-marco img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 358 / 414;       /* misma forma que en tu diseño */
+    object-fit: cover;
+}
+ 
+/* TÍTULO CON SU BLOQUE */
+.see-titulo {
+    display: flex;
+    align-items: center;
+    margin-top: 6vw;
+}
+ 
+.see-titulo::before {
+    content: "";
+    width: 7.5vw;
+    height: 5vw;
+    background-color: #3E92CC;
+}
+ 
+.see-titulo h2 {
+    margin-left: 5.2vw;
+    color: #ffffff;
+    font-family: 'p22-underground', 'Montserrat', sans-serif;
+    font-size: 3.1vw;
+    letter-spacing: 0.2vw;
+}
+ 
+/* DESCRIPCIÓN */
+.see-texto {
+    width: 64vw;
+    margin: 2vw 0 0 15.4vw;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4vw;
+    font-weight: 600;
+    line-height: 1.6;
+}
+ 
+/* BLOQUE DE ABAJO */
+.see-bloque {
+    width: 16.2vw;
+    height: 5.1vw;
+    margin-top: 5vw;
+    background-color: #3E92CC;
+}
+
+/* ===== POSTRE DE QUESO ===== */
+.postre {
+    padding: 40px 0 80px;
+}
+
+/* CUADRO AZUL CON SOMBRA BLANCA */
+.postre-marco {
+    width: 45vw;                  /* tamaño del cuadro */
+    margin-left: 13vw;
+    padding: 2.2vw 2vw 3vw;
+    background-color: #3E92CC;
+    box-shadow: 1.3vw 1.2vw 0 #ffffff;
+}
+
+.postre-marco img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 318 / 323;
+    object-fit: cover;
+}
+
+/* TÍTULO CON SU BLOQUE */
+.postre-titulo {
+    display: flex;
+    align-items: center;
+    margin-top: 3vw;
+}
+
+.postre-titulo::before {
+    content: "";
+    width: 6vw;
+    height: 3.8vw;
+    background-color: #3E92CC;
+}
+
+.postre-titulo h2 {
+    margin-left: 7vw;
+    color: #ffffff;
+    font-family: 'p22-underground', 'Montserrat', sans-serif;
+    font-size: 2.3vw;
+    letter-spacing: 0.2vw;
+}
+
+/* DESCRIPCIÓN */
+.postre-texto {
+    width: 47vw;
+    margin: 1.8vw 0 0 15.5vw;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.15vw;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* BLOQUE DE ABAJO */
+.postre-bloque {
+    width: 12vw;
+    height: 3.8vw;
+    margin-top: 4vw;
+    background-color: #3E92CC;
+}
+
+
+/* ===== EDITORIAL: DIVSITOS ===== */
+.bloquesito-azulejo,
+.editorial-visual .divsito2 { width: 100%; }
+
+.editorial-visual .divsito4,
+.editorial-visual .divsito6 { margin-left: auto; }
+
+.editorial-visual div {
+    position: relative;
+    z-index: 2;                 /* quedan encima de la revista */
+}
+
+/* ===== REVISTA CÉNIT ===== */
+.cenit {
+    padding-bottom: 80px;
+}
+
+.cenit-imagen {
+    display: block;
+    width: 100%;
+    aspect-ratio: 563 / 581;
+    object-fit: cover;
+    margin-top: -290px;         /* sube la imagen detrás de los divsitos */
+}
+
+.cenit-titulo {
+    display: flex;
+    align-items: center;
+    margin-top: 6vw;
+}
+
+.cenit-titulo::before {
+    content: "";
+    width: 7.1vw;
+    height: 5.1vw;
+    background-color: #3E92CC;
+}
+
+.cenit-titulo h2 {
+    margin-left: 2.7vw;
+    color: #ffffff;
+    font-family: 'p22-underground', 'Montserrat', sans-serif;
+    font-size: 2.9vw;
+    letter-spacing: 0.2vw;
+}
+
+.cenit-texto {
+    width: 63vw;
+    margin: 3vw 0 0 15vw;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.35vw;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.cenit-texto p {
+    margin-bottom: 2vw;
+}
+
+
+
+/* ===== PÁGINAS INTERNAS CÉNIT ===== */
+.paginas {
+    padding-bottom: 7vw;
+}
+
+/* BLOQUE AZUL DE ARRIBA */
+.paginas-bloque {
+    width: 15.3vw;
+    height: 4.8vw;
+    background-color: #3E92CC;
+    margin-bottom: 2.8vw;
+}
+
+/* DOS IMÁGENES DE ARRIBA */
+.paginas-fila {
+    display: flex;
+    gap: 2.4vw;
+    margin-left: 4.2vw;
+}
+
+.paginas img {
+    display: block;
+    height: auto;
+    object-fit: cover;
+}
+
+.pagina-1 {
+     width: 87vw;
+    aspect-ratio: 439 / 293;
+    margin: 6.5vw 0 0 6.7vw;
+       position: relative;
+    left: 2vw;         /* positivo = derecha, negativo = izquierda */
+}
+
+.pagina-2 {
+    width: 45vw;
+    aspect-ratio: 227 / 302;
+}
+
+/* IMAGEN GRANDE DE ABAJO */
+.pagina-3 {
+    width: 87vw;
+    aspect-ratio: 439 / 293;
+    margin: 6.5vw 0 0 6.7vw;
+}
+
+/* ===== SUZUKI ===== */
+.sz {
+    padding-top: 3vw;
+}
+
+/* TÍTULO CON SU BLOQUE */
+.sz-titulo {
+    display: flex;
+    align-items: center;
+}
+
+.sz-titulo::before {
+    content: "";
+    width: 7.3vw;
+    height: 4.8vw;
+    background-color: #3E92CC;
+}
+
+.sz-titulo h2 {
+    margin-left: 2.5vw;
+    color: #ffffff;
+    font-family: 'p22-underground', 'Montserrat', sans-serif;
+    font-size: 2.9vw;
+    letter-spacing: 0.2vw;
+}
+
+/* DESCRIPCIÓN */
+.sz-texto {
+    width: 64vw;
+    margin: 2.5vw 0 0 15.2vw;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.35vw;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* BLOQUE DE ABAJO */
+.sz-bloque {
+    width: 16vw;
+    height: 5vw;
+    margin-top: 4.5vw;
+    background-color: #3E92CC;
+}
+
+/* IMAGEN GRANDE */
+.sz-imagen {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.nestle {
+    padding-bottom: 5vw;
+}
+
+
+/* ===== AFICHES NESTLÉ ===== */
+.afiches {
+    display: flex;
+    justify-content: center;
+    gap: 7vw;                  /* espacio entre los cuadros */
+    padding: 2vw 0 7vw;
+}
+
+.afiche {
+    width: 32vw;               /* tamaño de cada cuadro */
+    padding: 2.2vw;
+    background-color: #3E92CC;
+    box-shadow: 1.1vw 1.1vw 0 #ffffff;
+}
+
+.afiche img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 252 / 317;
+    object-fit: cover;
+}
+
+
+/* ===== TAIRONAS GAME ===== */
+.tg-visual {
+    position: relative;
+    background-color: #000000;
+}
+
+.tg-imagen {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding-top: 70px;          /* para que la barra no tape la cabeza */
+}
+
+/* DIVSITOS ENCIMA DE LA IMAGEN */
+.tg-visual div {
+    position: absolute;
+    margin: 0;
+    z-index: 2;
+}
+
+.tg-visual .divsito2 { top: 0; left: 0; width: 100%; }
+.tg-visual .divsito3 { top: 70px; left: 0; }
+.tg-visual .divsito4 { top: 70px; right: 0; }
+.tg-visual .divsito5 { top: 220px; left: 0; }
+.tg-visual .divsito6 { top: 220px; right: 0; }
+
+/* DEGRADADO DE NEGRO AL FONDO */
+.tg-degrade {
+    height: 8vw;
+    background: linear-gradient(to bottom, #000000, #142C45);
+}
+
+.tg-info {
+    padding-bottom: 6vw;
+}
+
+/* ===== BOCETOS TAIRONAS ===== */
+.bocetos {
+    padding: 2.5vw 0 8vw;
+}
+
+.bocetos-bloque {
+    width: 16.2vw;
+    height: 5vw;
+    background-color: #3E92CC;
+}
+
+.bocetos-grupo {
+    display: grid;
+    grid-template-columns: 38.9vw 38.9vw;
+    column-gap: 3.8vw;
+    row-gap: 3.7vw;
+    align-items: start;
+    margin: 5.5vw 0 0 11.2vw;
+}
+
+/* CUADRO AZUL CON SOMBRA BLANCA */
+.boceto {
+    padding: 2vw 2.2vw 1.5vw;
+    background-color: #3E92CC;
+    box-shadow: 1.2vw 1.2vw 0 #ffffff;
+}
+
+.boceto img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 6 / 5;
+    object-fit: contain;
+    background-color: #ffffff;
+}
+
+.boceto figcaption {
+    margin-top: 1.5vw;
+    text-align: center;
+    color: #10194D;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.6vw;
+    font-weight: 700;
+}
+
+/* POSICIÓN DE CADA CUADRO */
+.boceto-2 {
+    margin-top: 7vw;            /* un poco más abajo que el primero */
+}
+
+.boceto-3 {
+    grid-column: 1 / 3;
+    width: 38.9vw;
+    margin-left: 17.4vw;        /* centrado debajo de los otros dos */
+}
+
+.comida-imagen {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: -290px;      /* la sube detrás de los divsitos */
+}
+
+/* ===== FREE PRACTICE ===== */
+.practice {
+    padding: 2.5vw 0 9vw;
+}
+
+.practice-marco {
+    width: 62vw;                 /* tamaño del cuadro */
+    margin: 2.7vw 0 0 20.3vw;
+    padding: 2.5vw;
+    background-color: #3E92CC;
+    box-shadow: 1.9vw 1.8vw 0 #ffffff;
+}
+
+.practice-marco img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 385 / 522;
+    object-fit: cover;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* ENCABEZADO */
+.ilu-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 7vw;
+    height: 20vw;
+    padding-left: 4vw;
+}
+
+.ilu-volver {
+    display: block;
+    width: 5.5vw;
+    transition: transform 0.3s;
+}
+
+.ilu-volver:hover {
+    transform: scale(1.15);
+}
+
+.ilu-volver img {
+    display: block;
+    width: 100%;
+}
+
+.ilu-encabezado h1 {
+    font-family: "alfarn", sans-serif;
+    font-weight: 400;
+    font-size: 9.5vw;
+    text-transform: uppercase;
+}
+
+/* IMAGEN SOBRE FONDO NEGRO */
+.ilu-obra {
+    background-color: #000000;
+    padding: 7.4vw 0 3.7vw;
+}
+
+.ilu-obra img {
+    display: block;
+    width: 87%;
+    margin: 0 auto;
+}
+
+/* TÍTULO AMARILLO */
+.ilu-titulo {
+    margin-top: 1vw;
+    padding: 3vw 0;
+    background: linear-gradient(to bottom, #000000 55%, #1f1f1f);
+    text-align: center;
+}
+
+.ilu-titulo h2 {
+    font-family: "alfarn", sans-serif;
+    font-weight: 400;
+    font-size: 8.5vw;
+    color: #F8FF70;
+}
+
+/* TEXTO */
+.ilu-texto {
+    padding: 3vw 7vw 5vw;
+}
+
+.ilu-texto p {
+    max-width: 80vw;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5vw;
+    font-weight: 700;
+    line-height: 1.9;
+    color: #000000;
+}
+
+/* ===== ICONOS DE REDES ===== */
+.redes-iconos {
+    display: flex;
+    gap: 14px;              /* espacio entre iconos */
+     margin-top: 150px;       /* más = más ABAJO */
+    margin-left: -1000px;     /* más negativo = más a la IZQUIERDA */
+}
+
+.redes-iconos img {
+    display: block;
+    width: 100px;            /* tamaño de cada icono */
+    height: 100px;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.redes-iconos a:hover img {
+    transform: scale(1.15); /* crece al pasar el mouse */
+}
